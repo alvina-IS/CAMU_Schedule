@@ -32,22 +32,23 @@ Publish the website in the LocalHost.
 
 ## PROGRAM :
 
-slot.html
+bootstrap.html
 
 ```
 
 <html>
 <head>
 	<title>Time Table</title>
-	<link rel="stylesheet" href="slot.css">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
 </head>
 <body>
-    <img class="img" src="logo.png">
     
-    <table class="tabletime" align="center" border="1" cellspacing="2" cellpading="2">
-      <caption align="center"><b>SLOT TIME TABLE - S Kamalika-26011027</b></caption>
+    <table class="table table-bordered"
+      <caption><b>SLOT TIME TABLE - S Kamalika-26011027</b></caption>
 
-    <tr  bgcolor="#baa3e8" align="center">
+    <tr class="bg-info">
         <th >Day/Time</th>
         <th >8:00 - 9:30</th>
         <th >9:45 - 11:15</th>
@@ -57,15 +58,15 @@ slot.html
         <th >3:00 - 4:30</th>
     </tr>
 
-    <tr align="center">
-        <td bgcolor="#baa3e8" > <b>Monday</b></td>
+    <tr class="bg-warning">
+        <td class="bg-info"><b>Monday</b></td>
         <td>FREE SLOT</td>
         <td >FWAD</td>
         <td colspan="4">FREE SLOT</td>
     </tr>
 
-    <tr align="center">
-        <td bgcolor="#baa3e8"><b>Tuesday</b></td>
+    <tr class="bg-warning">
+        <td class="bg-info"><b>Tuesday</b></td>
         <td >FREE SLOT</td>
         <td >PYTHON</td>
         <td >LUNCH BREAK</td>
@@ -74,15 +75,15 @@ slot.html
         <td >FREE SLOT</td>    
     </tr>
 
-    <tr align="center">
-        <td bgcolor="#baa3e8" ><b>Wednesday</b></td>
+    <tr class="bg-warning" >
+        <td class="bg-info" ><b>Wednesday</b></td>
         <td>FWAD</td>
         <td colspan="4">FREESLOT</td>
         <td >EDM</td>    
     </tr>
 
-    <tr align="center">
-        <td bgcolor="#baa3e8"  > <b>Thursday</b> </td>
+    <tr class="bg-warning" >
+        <td  class="bg-info"> <b>Thursday</b> </td>
         <td >MATH</td>
         <td >PYTHON</td>
         <td>MM</td>
@@ -92,62 +93,63 @@ slot.html
   
     </tr >
 
-        <tr align="center">
-        <td bgcolor="#baa3e8" ><b>Friday</b></td>
+        <tr class="bg-warning">
+        <td class="bg-info" ><b>Friday</b></td>
         <td >CLC</td>
         <td >PYTHON</td>
         <td >MM</td>
         <td colspan="3" >FREE SLOT</td>
     </tr >
-        <tr align="center">
-        <td bgcolor="#baa3e8"  ><b>Saturday</b></td>
+        <tr class="bg-warning" >
+        <td class="bg-info" ><b>Saturday</b></td>
         <td>MATH</td>
         <td >CLC</td>
         <td>MM</td>
         <td>LUNCH BREAK</td>
         <td>BEEE</td>
         <td>FREE SLOT</td>
+
     </tr>
     </table>
 <br>
 <br>
-    <table class="course" align="center" border="1" cellspacing="2" cellpading="2">
-    <tr>
+    <table class="table table-bordered" >
+    <tr class="bg-danger">
         <th >S.No</th>
         <th >Subject Code</th>
         <th >Subject Name</th>
     </tr>
-    <tr align="center">
-        <td >1.</td>
+    <tr class="success">
+        <td>1.</td>
         <td >19AI301</td>
         <td >Python Programming (PYTHON)</td>
     </tr>
-        <tr align="center">
+        <tr class="success">
         <td >2.</td>
         <td >19AI414</td>
         <td >Fundamental of Web Application Development (FWAD)</td>
     </tr>
-        <tr align="center">
+        <tr class="success">
         <td >3.</td>
         <td >19MA201</td>
         <td >Calculus and Matrix Algebra (MATH)</td>
     </tr>
-        <tr align="center">
+        <tr class="success">
         <td >4.</td>
         <td >19AI302</td>
         <td >Engineering Design and Modelling (EDM)</td>
     </tr >
-        <tr align="center">
+        <tr class="success">
         <td >5.</td>
         <td >19CS418</td>
         <td >Cyber Law And Complaiance (CLC)</td>
     </tr>
-        <tr align="center">
+        <tr class="success">
         <td >6.</td>
         <td >19EE305</td>
         <td >Basic Electric, Electronic and Measurement (BEEE)</td>
     </tr>
-        <tr align="center">
+        <tr class="success">
         <td >7.</td>
         <td > - </td>
         <td >Mentor Meet(MM)</td>
@@ -158,61 +160,15 @@ slot.html
 
 ```
 
-slot.css
-
-```
-.img{
-    width:50%;
-    margin-left: 350px;
-}
-.timetable{
-    background-color: #f3e3d6; 
-    margin-bottom:25px; 
-    margin-top:40px;
-}
-.timetable caption{
-    font-size:20px; 
-    margin-bottom: 5px;
-}
-.tabletime tr th{
-    width: 125px;
-    height: 25px;
-}
-.tabletime tr td{
-    width: 125px;
-    height: 25px;
-}
-
-.course tr td:nth-child(1){
-width: 100px;
-height: 30px;
-}
-
-.course tr td:nth-child(2){
-width: 250px;
-height: 30px;
-}
-
-.course tr td:nth-child(3){
-width: 300px;
-height: 30px;
-}
-.course tr th{
-height: 30px;
-}
-
-```
-
-
 ## OUTPUT:
 
 Webpage:
 
-<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/6d383b4e-b14e-409d-8c42-2ee2333c7c62" />
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/3c095568-f62d-41c0-97f9-4982c5d8ff50" />
 
 Server side:
 
-<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/d78812e0-7b91-4fa3-8307-cd5712e539fd" />
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/26eda5aa-81ee-4315-807e-20916cd89eea" />
 
 
 ## RESULT:
