@@ -46,7 +46,7 @@ bootstrap.html
 <body>
     
     <table class="table table-bordered"
-      <caption><b>SLOT TIME TABLE - S Kamalika-26011027</b></caption>
+      <caption><b>SLOT TIME TABLE - Alvina Sha - 26013515</b></caption>
 
     <tr class="bg-info">
         <th >Day/Time</th>
